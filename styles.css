@@ -26,27 +26,26 @@ body{
 
 .chat {
     width: 420px;
-    max-width: 95%; /* Responsive: no se sale en pantallas pequeñas */
-    height: 550px;  /* TAMAÑO FIJO: El contenedor no crecerá más de esto */
+    max-width: 95%; 
+    height: 550px;  
     background: var(--chat);
     padding: 20px;
     border-radius: 20px;
     display: flex;
     flex-direction: column;
     box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-    box-sizing: border-box; /* Asegura que el padding no sume al tamaño final */
+    box-sizing: border-box; 
 }
 
 .messages {
-    flex: 1;           /* Ocupa todo el espacio disponible entre el título y el input */
-    overflow-y: auto;  /* Activa el scroll vertical si el contenido desborda */
+    flex: 1;           
+    overflow-y: auto;  
     margin-bottom: 15px;
-    padding-right: 5px; /* Espacio para que el scrollbar no tape el texto */
+    padding-right: 5px; 
     display: flex;
-    flex-direction: column; /* Mantiene el orden de los mensajes */
+    flex-direction: column; 
 }
 
-/* Opcional: Personalizar el scroll para que se vea más moderno */
 .messages::-webkit-scrollbar {
     width: 6px;
 }

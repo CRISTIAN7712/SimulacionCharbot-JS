@@ -8,7 +8,7 @@ const titulo = document.getElementById("titulo");
 let knowledgeBase = null;
 
 /* =====================================================
-1️⃣ Manipulación inicial
+Manipulación inicial
 ===================================================== */
 
 titulo.textContent = "🤖 ChatBot con Base de Conocimiento";
@@ -22,7 +22,7 @@ contador.style.cssText = "font-weight:bold; margin-top:5px;";
 titulo.setAttribute("data-version","3.0");
 
 /* =====================================================
-2️⃣ Cargar JSON externo
+Cargar JSON externo
 ===================================================== */
 
 async function cargarConocimiento(){
@@ -46,7 +46,7 @@ async function cargarConocimiento(){
 cargarConocimiento();
 
 /* =====================================================
-3️⃣ Motor de búsqueda inteligente
+Motor de búsqueda inteligente
 ===================================================== */
 
 function buscarRespuesta(texto){
@@ -84,7 +84,7 @@ function buscarRespuesta(texto){
 }
 
 /* =====================================================
-4️⃣ Crear mensajes dinámicamente
+Crear mensajes dinámicamente
 ===================================================== */
 
 function actualizarContador(){
@@ -113,7 +113,7 @@ function crearMensaje(texto,tipo){
 }
 
 /* =====================================================
-5️⃣ Función central de envío
+Función central de envío
 ===================================================== */
 
 function enviarMensaje(){
@@ -152,7 +152,7 @@ function enviarMensaje(){
 }
 
 /* =====================================================
-6️⃣ Eventos
+Eventos
 ===================================================== */
 
 // Click en botón
@@ -167,7 +167,7 @@ input.addEventListener("keydown", (e)=>{
 });
 
 /* =====================================================
-7️⃣ Clonar y eliminar mensajes
+Clonar y eliminar mensajes
 ===================================================== */
 
 messages.addEventListener("dblclick",(e)=>{
@@ -188,7 +188,7 @@ messages.addEventListener("dblclick",(e)=>{
 });
 
 /* =====================================================
-8️⃣ Tema dinámico
+Tema dinámico
 ===================================================== */
 
 themeBtn.addEventListener("click",()=>{
@@ -196,7 +196,7 @@ themeBtn.addEventListener("click",()=>{
 });
 
 /* =====================================================
-9️⃣ Función de Reinicio
+Función de Reinicio
 ===================================================== */
 
 function reiniciarChat() {
