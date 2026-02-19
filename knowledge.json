@@ -1,0 +1,1159 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": [
+        "hola", "buenas", "saludos", "hey", "qué tal", "buenos días", 
+        "buenas tardes", "holi", "holaa", "que onda", "como andas",
+        "hello", "hi", "good morning", "good afternoon"
+      ],
+      "responses": [
+        "¡Hola! 👋 Me alegra verte. ¿En qué puedo ayudarte hoy?",
+        "¡Buenas! 😊 Estoy aquí para resolver tus dudas.",
+        "Hola 👨‍💻 ¿Qué necesitas aprender o consultar?",
+        "¡Hey! ¿Cómo estás? Cuéntame qué necesitas saber.",
+        "Saludos 🤓 ¿En qué tema puedo orientarte?"
+      ],
+      "context": "inicio",
+      "follow_up": ["ayuda", "temas_disponibles"]
+    },
+    {
+      "tag": "despedida",
+      "patterns": [
+        "adios", "hasta luego", "nos vemos", "bye", "chao", 
+        "hasta pronto", "me voy", "gracias adios", "see you",
+        "goodbye", "hasta la vista", "nos vemos luego"
+      ],
+      "responses": [
+        "¡Hasta pronto! 👋 Que tengas un excelente día.",
+        "Nos vemos 😊 Vuelve cuando quieras seguir aprendiendo.",
+        "Adiós 🌟 Recuerda que siempre estaré aquí para ayudarte.",
+        "¡Cuídate mucho! Espero verte de nuevo pronto."
+      ],
+      "context": "despedida"
+    },
+    {
+      "tag": "javascript",
+      "patterns": [
+        "javascript", "js", "frontend", "dom", "eventos js", 
+        "funciones js", "variables javascript", "que es javascript",
+        "como usar javascript", "programar en js", "js moderno",
+        "ecmascript", "es6", "arrow functions", "promesas js"
+      ],
+      "responses": [
+        "JavaScript es el lenguaje que da vida a las páginas web. Con él puedes crear interacciones dinámicas, animaciones y aplicaciones completas.",
+        "JS permite manipular el DOM y crear aplicaciones interactivas. ¿Te interesa algún tema específico como eventos, fetch API o promesas?",
+        "JavaScript moderno (ES6+) incluye características increíbles como arrow functions, template strings, desestructuración y módulos.",
+        "Con JavaScript puedes hacer desde simples validaciones en formularios hasta aplicaciones complejas como juegos o SPA."
+      ],
+      "related_topics": ["dom", "eventos", "fetch", "async_await"],
+      "difficulty": "principiante",
+      "resources": ["MDN Web Docs", "JavaScript.info"]
+    },
+    {
+      "tag": "javascript_avanzado",
+      "patterns": [
+        "async await", "promesas js", "callbacks", "programación asíncrona",
+        "closures", "prototypes", "this js", "event loop", "call stack",
+        "hoisting", "scope js", "closure javascript"
+      ],
+      "responses": [
+        "La programación asíncrona en JS es fundamental: promesas, async/await y callbacks te ayudan a manejar operaciones que toman tiempo.",
+        "El event loop es lo que hace posible el comportamiento no bloqueante de JavaScript. ¿Quieres que te explique cómo funciona?",
+        "Closures y scope son conceptos avanzados pero esenciales para entender JS en profundidad.",
+        "Las promesas y async/await revolucionaron el manejo de operaciones asíncronas en JS. ¿Necesitas ejemplos prácticos?"
+      ],
+      "related_topics": ["backend", "node"],
+      "difficulty": "avanzado",
+      "prerequisites": ["javascript"]
+    },
+    {
+      "tag": "html",
+      "patterns": [
+        "html", "estructura web", "etiquetas", "elementos html",
+        "html5", "semantica html", "etiquetas semanticas", "doctype",
+        "header", "footer", "main", "article", "section", "nav"
+      ],
+      "responses": [
+        "HTML5 define la estructura semántica de una página web con etiquetas como <header>, <nav>, <main>, <article>, <section> y <footer>.",
+        "Las etiquetas semánticas ayudan al SEO y la accesibilidad. ¿Quieres que te muestre cómo estructurar correctamente una página?",
+        "HTML es el esqueleto de cualquier web. Combinado con CSS y JS crea experiencias completas.",
+        "¿Sabías que HTML5 introdujo etiquetas multimedia como <video> y <audio>? Muy útiles para contenido rico."
+      ],
+      "related_topics": ["css", "javascript", "accesibilidad"],
+      "difficulty": "principiante"
+    },
+    {
+      "tag": "css",
+      "patterns": [
+        "css", "estilos", "diseño", "flexbox", "grid", "animaciones css",
+        "selectores css", "responsive design", "media queries", "bootstrap",
+        "tailwind", "sass", "scss", "css moderno"
+      ],
+      "responses": [
+        "CSS te permite dar estilo y crear diseños profesionales. Flexbox y Grid son herramientas poderosas para layouts.",
+        "CSS moderno incluye variables, funciones calc(), y animaciones increíbles con @keyframes.",
+        "El responsive design con media queries es esencial para que tu web se vea bien en todos los dispositivos.",
+        "¿Prefieres frameworks como Bootstrap/Tailwind o CSS puro? Ambos tienen sus ventajas."
+      ],
+      "related_topics": ["html", "responsive", "animaciones"],
+      "difficulty": "principiante",
+      "subtopics": ["flexbox", "grid", "animaciones", "sass"]
+    },
+    {
+      "tag": "backend",
+      "patterns": [
+        "backend", "servidor", "node", "api", "rest api", "express",
+        "nodejs", "npm", "servidor web", "http", "middleware",
+        "rutas backend", "autenticacion", "jwt", "cookies"
+      ],
+      "responses": [
+        "El backend maneja la lógica del servidor, autenticación, y conexión con bases de datos.",
+        "Node.js con Express es una combinación popular para crear APIs REST robustas.",
+        "Las APIs RESTful permiten comunicación entre frontend y backend usando métodos HTTP.",
+        "Conceptos importantes: middleware, autenticación JWT, manejo de sesiones y variables de entorno."
+      ],
+      "related_topics": ["base_datos", "javascript_avanzado", "seguridad"],
+      "difficulty": "intermedio",
+      "frameworks": ["Express", "NestJS", "Fastify"]
+    },
+    {
+      "tag": "base_datos",
+      "patterns": [
+        "base de datos", "mysql", "mongodb", "sql", "nosql",
+        "postgresql", "firebase", "consulta sql", "crud",
+        "relaciones bd", "modelado datos", "mongoose"
+      ],
+      "responses": [
+        "Las bases de datos SQL (MySQL, PostgreSQL) son ideales para datos estructurados y relaciones complejas.",
+        "MongoDB como NoSQL ofrece flexibilidad con documentos JSON, perfecto para aplicaciones que evolucionan rápido.",
+        "Firebase combina base de datos en tiempo real con autenticación y hosting, ideal para MVPs.",
+        "¿Necesitas ayuda con consultas SQL, modelado de datos o conexión desde Node.js?"
+      ],
+      "related_topics": ["backend", "crud", "api"],
+      "difficulty": "intermedio",
+      "database_types": ["SQL", "NoSQL", "NewSQL"]
+    },
+    {
+      "tag": "ia",
+      "patterns": [
+        "ia", "inteligencia artificial", "machine learning", "deep learning",
+        "redes neuronales", "openai", "chatgpt", "modelos lenguaje",
+        "nlp", "procesamiento lenguaje natural", "neural networks"
+      ],
+      "responses": [
+        "La IA permite a las máquinas aprender patrones de datos. Machine Learning es su rama principal con algoritmos de aprendizaje.",
+        "Los modelos de lenguaje como GPT están revolucionando los chatbots y asistentes virtuales.",
+        "Deep Learning usa redes neuronales profundas para tareas complejas como visión por computadora o NLP.",
+        "¿Sabías que muchos chatbots actuales usan embeddings y transformers para entender mejor el contexto?"
+      ],
+      "related_topics": ["nlp", "python", "data_science"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "ayuda",
+      "patterns": [
+        "ayuda", "no entiendo", "explicame", "que significa",
+        "puedes explicar", "no comprendo", "necesito ayuda",
+        "ayudame", "me puedes explicar", "dudas"
+      ],
+      "responses": [
+        "¡Claro! 😊 Estoy aquí para ayudarte. ¿Qué tema específico necesitas que te explique?",
+        "Cuéntame exactamente qué parte no entiendes y lo desglosamos paso a paso.",
+        "No te preocupes, todos aprendemos a nuestro ritmo. ¿Qué concepto te gustaría repasar?",
+        "Puedo explicarte desde conceptos básicos hasta avanzados. ¿Por dónde quieres empezar?"
+      ],
+      "context": "ayuda_general",
+      "follow_up": ["temas_disponibles"]
+    },
+    {
+      "tag": "temas_disponibles",
+      "patterns": [
+        "que temas sabes", "que puedes hacer", "que sabes",
+        "temas disponibles", "que conoces", "cuales son tus temas",
+        "sobre que me puedes hablar", "en que me puedes ayudar"
+      ],
+      "responses": [
+        "Puedo ayudarte con estos temas principales: HTML, CSS, JavaScript (básico y avanzado), Backend, Bases de datos, IA y más.",
+        "Mis especialidades incluyen desarrollo web (frontend y backend), bases de datos, inteligencia artificial y conceptos de programación.",
+        "Estos son mis temas principales:\n- 🌐 HTML5 y estructura web\n- 🎨 CSS, Flexbox, Grid\n- ⚡ JavaScript (básico y avanzado)\n- 🔧 Backend con Node.js\n- 💾 Bases de datos SQL/NoSQL\n- 🤖 IA y Machine Learning\n\n¿Sobre cuál te gustaría saber más?"
+      ],
+      "context": "menu_principal"
+    },
+    {
+      "tag": "agradecimiento",
+      "patterns": [
+        "gracias", "thank you", "thanks", "te agradezco",
+        "muy amable", "gracias por tu ayuda", "muchas gracias"
+      ],
+      "responses": [
+        "¡De nada! 😊 Me alegra poder ayudarte.",
+        "¡Para eso estoy! Si tienes más dudas, aquí estaré.",
+        "Un placer ayudarte 🌟 ¿Necesitas algo más?",
+        "¡No hay problema! Siempre es bueno aprender juntos."
+      ]
+    },
+    {
+      "tag": "precios_cursos",
+      "patterns": [
+        "precios", "cuanto cuesta", "valor", "costo",
+        "precio cursos", "cursos pagos", "membresia", "suscripcion"
+      ],
+      "responses": [
+        "Contamos con diferentes planes:\n- 🆓 Plan Gratuito: Acceso a lecciones básicas\n- 💼 Plan Pro: $29.99/mes - Cursos completos + ejercicios\n- 👨‍💼 Plan Empresarial: Consultar precios para equipos\n\n¿Te gustaría más información sobre algún plan específico?",
+        "Nuestros precios están diseñados para todos los bolsillos. ¿Qué tipo de contenido te interesa? Podemos recomendarte el mejor plan."
+      ],
+      "requires_auth": false
+    },
+    {
+      "tag": "inscripcion",
+      "patterns": [
+        "inscribirme", "registrarme", "crear cuenta", "como me registro",
+        "quiero inscribirme", "empezar a aprender", "comenzar curso"
+      ],
+      "responses": [
+        "¡Excelente decisión! 🎓 Para inscribirte:\n1. Ve a nuestro sitio web\n2. Haz clic en 'Registrarse'\n3. Elige tu plan\n4. Completa tus datos\n\n¿Necesitas ayuda con algún paso específico?",
+        "Me alegra que quieras empezar. Puedes registrarte fácilmente en nuestra plataforma. ¿Prefieres el plan gratuito para probar o ya tienes claro que quieres el completo?"
+      ]
+    },
+    {
+      "tag": "horarios",
+      "patterns": [
+        "horarios", "disponibilidad", "cuando hay clases",
+        "horario cursos", "fechas", "proximos cursos"
+      ],
+      "responses": [
+        "Nuestros cursos son 100% online y asíncronos, ¡puedes aprender a tu propio ritmo! 🕒\n\nAdemás, tenemos sesiones en vivo:\n- Lunes: JavaScript (18:00 - 20:00)\n- Miércoles: Backend (18:00 - 20:00)\n- Viernes: Proyectos prácticos (17:00 - 19:00)\n\n¿Te gustaría unirte a alguna sesión en particular?"
+      ]
+    },
+    {
+      "tag": "certificacion",
+      "patterns": [
+        "certificado", "certificacion", "titulo", "diploma",
+        "avalan mis estudios", "validez certificado"
+      ],
+      "responses": [
+        "Sí, todos nuestros cursos incluyen certificado de finalización 📜\n\n- Certificado digital verificado\n- Válido para hoja de vida\n- Con código QR de autenticación\n- Avalado por instituciones tecnológicas\n\n¿Necesitas más detalles sobre la certificación?"
+      ]
+    },
+    {
+      "tag": "default",
+      "patterns": [],
+      "responses": [
+        "Interesante 🤔 ¿Podrías darme más contexto o reformular tu pregunta?",
+        "No estoy seguro de haber entendido completamente. ¿Puedes explicarlo de otra manera?",
+        "Ese tema no está en mi base de conocimiento actual, pero estoy aprendiendo constantemente. ¿Quieres preguntar sobre desarrollo web, IA o bases de datos?",
+        "Hmm 🤔 ¿Podrías ser más específico? Puedo ayudarte mejor con temas técnicos concretos.",
+        "¿Te refieres a algún tema de programación, desarrollo web o tecnología? Intento especializarme en esas áreas."
+      ],
+      "context": "fallback",
+      "suggestions": ["temas_disponibles", "ayuda"]
+    },
+    {
+      "tag": "git",
+      "patterns": [
+        "git", "control de versiones", "commit", "push", "pull",
+        "merge", "branch", "repositorio", "github", "gitlab",
+        "como usar git", "comandos git", "conflicto git", "git init",
+        "git clone", "git status", "git log", "ramas git"
+      ],
+      "responses": [
+        "Git es esencial para el control de versiones. Te ayuda a trackear cambios y colaborar en equipo.",
+        "Los comandos básicos son: git init, git add, git commit, git push y git pull.",
+        "¿Tienes problemas con un merge conflict o necesitas ayuda con branches?",
+        "GitHub y GitLab son plataformas para alojar tus repositorios Git de forma remota."
+      ],
+      "related_topics": ["github", "colaboracion", "backend"],
+      "difficulty": "principiante",
+      "resources": ["Git Documentation", "GitHub Learning Lab"]
+    },
+    {
+      "tag": "testing",
+      "patterns": [
+        "testing", "pruebas", "unit tests", "jest", "mocha",
+        "testing javascript", "test automatizados", "calidad codigo",
+        "como testear", "cypress", "selenium", "test integration",
+        "test e2e", "debugging", "depurar codigo"
+      ],
+      "responses": [
+        "El testing es crucial para asegurar que tu código funcione correctamente.",
+        "Jest es popular para testing en JavaScript. ¿Quieres ejemplos de unit tests?",
+        "Hay diferentes tipos: unit tests, integration tests y end-to-end tests.",
+        "La depuración (debugging) te ayuda a encontrar y corregir errores en tu código."
+      ],
+      "related_topics": ["javascript", "javascript_avanzado", "backend"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "devops",
+      "patterns": [
+        "devops", "deploy", "docker", "kubernetes", "ci/cd",
+        "pipeline", "aws", "azure", "google cloud", "servidores",
+        "como desplegar", "hosting", "vercel", "netlify", "heroku",
+        "contenedores", "infraestructura", "cloud computing"
+      ],
+      "responses": [
+        "DevOps conecta desarrollo y operaciones. Docker y CI/CD son clave.",
+        "Para deploy frontend, Vercel y Netlify son excelentes opciones gratuitas.",
+        "¿Te interesa aprender sobre contenedores, cloud o automatización de deploy?",
+        "Docker permite empaquetar tu aplicación con todas sus dependencias."
+      ],
+      "related_topics": ["backend", "git", "base_datos"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "react",
+      "patterns": [
+        "react", "reactjs", "componentes react", "hooks", "useState",
+        "useEffect", "jsx", "virtual dom", "react router", "redux",
+        "estado react", "props react", "context api", "nextjs"
+      ],
+      "responses": [
+        "React es una librería de JavaScript para construir interfaces de usuario.",
+        "Los hooks como useState y useEffect revolucionaron el manejo de estado en React.",
+        "JSX permite escribir HTML dentro de JavaScript de forma declarativa.",
+        "Next.js es un framework basado en React que añade SSR y routing automático."
+      ],
+      "related_topics": ["javascript", "frontend", "javascript_avanzado"],
+      "difficulty": "intermedio",
+      "resources": ["React Docs", "Next.js Documentation"]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "python", "python basico", "sintaxis python", "pip",
+        "virtualenv", "django", "flask", "fastapi", "python web",
+        "scripts python", "automatizacion python", "data science python"
+      ],
+      "responses": [
+        "Python es un lenguaje versátil usado en web, data science, IA y automatización.",
+        "Django y Flask son frameworks populares para desarrollo web con Python.",
+        "La sintaxis de Python es limpia y legible, ideal para principiantes.",
+        "pip es el gestor de paquetes de Python para instalar librerías externas."
+      ],
+      "related_topics": ["ia", "backend", "base_datos"],
+      "difficulty": "principiante",
+      "resources": ["Python.org", "Real Python"]
+    },
+    {
+      "tag": "typescript",
+      "patterns": [
+        "typescript", "ts", "tipado estatico", "interfaces ts",
+        "generics typescript", "tipos ts", "typescript vs javascript",
+        "configurar typescript", "tsconfig", "tipado fuerte"
+      ],
+      "responses": [
+        "TypeScript añade tipado estático a JavaScript, mejorando la seguridad del código.",
+        "Las interfaces y tipos en TS ayudan a detectar errores antes de ejecutar.",
+        "TypeScript es muy popular en proyectos grandes y con equipos.",
+        "El archivo tsconfig.json configura cómo se compila tu código TypeScript."
+      ],
+      "related_topics": ["javascript", "react", "backend"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "api",
+      "patterns": [
+        "api", "rest api", "graphql", "endpoint", "http methods",
+        "get post put delete", "api rest", "consumir api", "crear api",
+        "swagger", "postman", "webhook", "api key", "autenticacion api"
+      ],
+      "responses": [
+        "Una API permite que diferentes aplicaciones se comuniquen entre sí.",
+        "REST usa métodos HTTP (GET, POST, PUT, DELETE) para operaciones CRUD.",
+        "GraphQL es una alternativa a REST que permite consultas más flexibles.",
+        "Postman y Swagger son herramientas esenciales para testear y documentar APIs."
+      ],
+      "related_topics": ["backend", "base_datos", "seguridad"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "seguridad",
+      "patterns": [
+        "seguridad", "seguridad web", "xss", "csrf", "sql injection",
+        "https", "encriptacion", "hash", "bcrypt", "oauth", "2fa",
+        "autenticacion segura", "proteger api", "vulnerabilidades"
+      ],
+      "responses": [
+        "La seguridad web es crítica. Protege contra XSS, CSRF y SQL Injection.",
+        "HTTPS encripta la comunicación entre cliente y servidor.",
+        "Nunca guardes contraseñas en texto plano. Usa bcrypt o similar para hashearlas.",
+        "OAuth y 2FA añaden capas extra de seguridad a la autenticación."
+      ],
+      "related_topics": ["backend", "api", "base_datos"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "responsive",
+      "patterns": [
+        "responsive", "mobile first", "media queries", "diseño adaptable",
+        "breakpoints", "viewport", "css responsive", "adaptar movil",
+        "tablet responsive", "flexible layout"
+      ],
+      "responses": [
+        "El diseño responsive asegura que tu web se vea bien en cualquier dispositivo.",
+        "Mobile first es una estrategia que diseña primero para móviles y luego escala.",
+        "Las media queries permiten aplicar estilos según el tamaño de pantalla.",
+        "El viewport meta tag es esencial para responsive design en móviles."
+      ],
+      "related_topics": ["css", "html", "frontend"],
+      "difficulty": "principiante"
+    },
+    {
+      "tag": "accesibilidad",
+      "patterns": [
+        "accesibilidad", "a11y", "wcag", "aria", "screen reader",
+        "accesibilidad web", "discapacidad", "navegacion teclado",
+        "contraste colores", "alt text", "semantic html"
+      ],
+      "responses": [
+        "La accesibilidad web asegura que todos puedan usar tu sitio, incluyendo personas con discapacidades.",
+        "WCAG son las pautas de accesibilidad para contenido web.",
+        "Los atributos ARIA mejoran la accesibilidad para lectores de pantalla.",
+        "El texto alternativo en imágenes es esencial para accesibilidad."
+      ],
+      "related_topics": ["html", "css", "seo"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "seo",
+      "patterns": [
+        "seo", "posicionamiento", "google", "meta tags", "keywords",
+        "optimizacion seo", "ranking", "backlinks", "seo tecnico",
+        "sitemap", "robots.txt", "schema markup"
+      ],
+      "responses": [
+        "SEO es el conjunto de técnicas para mejorar el posicionamiento en buscadores.",
+        "Las meta tags, títulos y descripciones son fundamentales para SEO.",
+        "El SEO técnico incluye velocidad de carga, sitemap y estructura de URLs.",
+        "Los backlinks de calidad mejoran la autoridad de tu sitio en Google."
+      ],
+      "related_topics": ["html", "accesibilidad", "frontend"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "performance",
+      "patterns": [
+        "performance", "optimizacion", "velocidad web", "lazy loading",
+        "cache", "minificacion", "compression", "core web vitals",
+        "lighthouse", "rendimiento web", "tiempo carga"
+      ],
+      "responses": [
+        "La performance web afecta directamente la experiencia del usuario y el SEO.",
+        "Lazy loading carga imágenes y recursos solo cuando son necesarios.",
+        "Core Web Vitals son métricas clave que Google usa para ranking.",
+        "Minificar CSS, JS y usar compresión Gzip mejora significativamente la velocidad."
+      ],
+      "related_topics": ["frontend", "seo", "devops"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "webpack",
+      "patterns": [
+        "webpack", "bundling", "module bundler", "webpack config",
+        "loaders", "plugins webpack", "tree shaking", "code splitting",
+        "babel", "transpilar", "empquetar codigo"
+      ],
+      "responses": [
+        "Webpack es un empaquetador de módulos que une todos tus archivos JS, CSS, etc.",
+        "Los loaders procesan diferentes tipos de archivos antes de añadirlos al bundle.",
+        "Code splitting divide tu código en chunks para cargar solo lo necesario.",
+        "Babel transpila JavaScript moderno a versiones compatibles con navegadores antiguos."
+      ],
+      "related_topics": ["javascript", "frontend", "devops"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "npm",
+      "patterns": [
+        "npm", "node package manager", "yarn", "pnpm", "package.json",
+        "instalar paquetes", "dependencias", "npm install", "node_modules",
+        "versiones paquetes", "actualizar npm", "npm scripts"
+      ],
+      "responses": [
+        "NPM es el gestor de paquetes de Node.js para instalar librerías y dependencias.",
+        "El archivo package.json define las dependencias y scripts de tu proyecto.",
+        "Yarn y pnpm son alternativas a npm con diferentes ventajas de rendimiento.",
+        "Los scripts de npm automatizan tareas como build, test y start."
+      ],
+      "related_topics": ["node", "backend", "javascript"],
+      "difficulty": "principiante"
+    },
+    {
+      "tag": "mongodb",
+      "patterns": [
+        "mongodb", "mongo", "documentos mongo", "colecciones",
+        "aggregation pipeline", "indexes mongo", "mongoose odm",
+        "mongodb atlas", "consultas mongo", "crud mongodb"
+      ],
+      "responses": [
+        "MongoDB es una base de datos NoSQL que almacena datos en documentos JSON.",
+        "Mongoose es un ODM que facilita trabajar con MongoDB desde Node.js.",
+        "Las agregaciones en MongoDB permiten transformar y analizar datos complejos.",
+        "MongoDB Atlas es el servicio cloud gestionado de MongoDB."
+      ],
+      "related_topics": ["base_datos", "backend", "node"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "sql",
+      "patterns": [
+        "sql", "mysql", "postgresql", "query sql", "join sql",
+        "subquery", "stored procedures", "transacciones sql",
+        "normalizacion", "indice sql", "foreign key", "primary key"
+      ],
+      "responses": [
+        "SQL es el lenguaje estándar para consultar bases de datos relacionales.",
+        "Los JOINs combinan datos de múltiples tablas basados en relaciones.",
+        "Las transacciones aseguran que múltiples operaciones se completen o fallen juntas.",
+        "La normalización reduce la redundancia y mejora la integridad de los datos."
+      ],
+      "related_topics": ["base_datos", "backend", "api"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "autenticacion",
+      "patterns": [
+        "autenticacion", "login", "registro", "session", "token",
+        "jwt", "oauth", "google login", "facebook login", "auth0",
+        "firebase auth", "password reset", "verificacion email"
+      ],
+      "responses": [
+        "La autenticación verifica la identidad del usuario antes de dar acceso.",
+        "JWT (JSON Web Tokens) es un estándar popular para autenticación stateless.",
+        "OAuth permite login con proveedores como Google, Facebook, GitHub.",
+        "Firebase Auth ofrece autenticación lista para usar con múltiples proveedores."
+      ],
+      "related_topics": ["seguridad", "backend", "api"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "websockets",
+      "patterns": [
+        "websockets", "socket.io", "real time", "tiempo real",
+        "conexion persistente", "chat en vivo", "notificaciones push",
+        "ws protocol", "socket server", "eventos en tiempo real"
+      ],
+      "responses": [
+        "WebSockets permiten comunicación bidireccional en tiempo real entre cliente y servidor.",
+        "Socket.io es una librería popular que simplifica el uso de WebSockets.",
+        "Ideal para chats, notificaciones, juegos multiplayer y dashboards en vivo.",
+        "A diferencia de HTTP, WebSocket mantiene la conexión abierta continuamente."
+      ],
+      "related_topics": ["backend", "api", "javascript_avanzado"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "pwa",
+      "patterns": [
+        "pwa", "progressive web app", "app web progresiva", "service worker",
+        "offline first", "installable web", "manifest json", "cache pwa",
+        "app movil web", "push notifications pwa"
+      ],
+      "responses": [
+        "Las PWA son aplicaciones web que funcionan como apps nativas.",
+        "Los Service Workers permiten funcionamiento offline y cache inteligente.",
+        "El manifest.json define cómo se instala y muestra tu PWA.",
+        "Las PWA pueden enviar notificaciones push incluso cuando el navegador está cerrado."
+      ],
+      "related_topics": ["frontend", "javascript", "performance"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "graphql",
+      "patterns": [
+        "graphql", "graphql api", "query graphql", "mutation graphql",
+        "schema graphql", "resolver graphql", "apollo", "relay",
+        "graphql vs rest", "subscriptions graphql"
+      ],
+      "responses": [
+        "GraphQL permite al cliente solicitar exactamente los datos que necesita.",
+        "Las queries obtienen datos, las mutations modifican datos, y las subscriptions son en tiempo real.",
+        "Apollo y Relay son clientes populares para trabajar con GraphQL.",
+        "A diferencia de REST, GraphQL evita el over-fetching y under-fetching de datos."
+      ],
+      "related_topics": ["api", "backend", "javascript_avanzado"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "microservicios",
+      "patterns": [
+        "microservicios", "arquitectura microservicios", "monolito",
+        "servicios distribuidos", "api gateway", "service mesh",
+        "docker microservicios", "kubernetes servicios", "escalar servicios"
+      ],
+      "responses": [
+        "Los microservicios dividen una aplicación en servicios pequeños e independientes.",
+        "Cada microservicio puede desarrollarse, desplegarse y escalarse por separado.",
+        "Un API Gateway centraliza el acceso a todos los microservicios.",
+        "Kubernetes es ideal para orquestar y gestionar contenedores de microservicios."
+      ],
+      "related_topics": ["devops", "backend", "api"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "clean_code",
+      "patterns": [
+        "clean code", "codigo limpio", "buenas practicas", "refactorizar",
+        "principios solid", "dry", "kiss", "nombres variables",
+        "comentarios codigo", "deuda tecnica", "code review"
+      ],
+      "responses": [
+        "Clean Code hace que tu código sea legible, mantenible y escalable.",
+        "Los principios SOLID guían el diseño de software orientado a objetos.",
+        "DRY (Don't Repeat Yourself) evita duplicación de código.",
+        "El code review mejora la calidad y comparte conocimiento en el equipo."
+      ],
+      "related_topics": ["testing", "backend", "javascript_avanzado"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "algoritmos",
+      "patterns": [
+        "algoritmos", "estructuras de datos", "complejidad", "big o",
+        "sorting", "searching", "recursion", "dynamic programming",
+        "arrays", "linked list", "trees", "graphs", "hash tables"
+      ],
+      "responses": [
+        "Los algoritmos y estructuras de datos son fundamentales para resolver problemas eficientemente.",
+        "La notación Big O describe la complejidad temporal y espacial de un algoritmo.",
+        "Arrays, listas enlazadas, árboles y grafos son estructuras de datos esenciales.",
+        "La programación dinámica optimiza problemas dividiéndolos en subproblemas."
+      ],
+      "related_topics": ["javascript_avanzado", "python", "ia"],
+      "difficulty": "avanzado"
+    },
+    {
+      "tag": "linux",
+      "patterns": [
+        "linux", "terminal", "bash", "comandos linux", "shell",
+        "permisos linux", "ubuntu", "debian", "servidor linux",
+        "ssh", "cron jobs", "procesos linux", "filesystem linux"
+      ],
+      "responses": [
+        "Linux es el sistema operativo más usado en servidores y desarrollo.",
+        "La terminal y bash son esenciales para automatizar tareas y gestionar servidores.",
+        "SSH permite conexión segura remota a servidores Linux.",
+        "Los permisos de archivos en Linux protegen la seguridad del sistema."
+      ],
+      "related_topics": ["devops", "backend", "servidores"],
+      "difficulty": "intermedio"
+    },
+    {
+      "tag": "vscode",
+      "patterns": [
+        "vscode", "visual studio code", "extensiones vscode", "editor codigo",
+        "debug vscode", "snippets vscode", "temas vscode", "atajos vscode",
+        "settings json", "workspace vscode", "intellisense"
+      ],
+      "responses": [
+        "VS Code es el editor de código más popular con miles de extensiones.",
+        "Extensiones como ESLint, Prettier y Live Server mejoran tu productividad.",
+        "Los snippets y atajos de teclado aceleran significativamente el desarrollo.",
+        "IntelliSense ofrece autocompletado inteligente basado en tu código."
+      ],
+      "related_topics": ["javascript", "python", "frontend"],
+      "difficulty": "principiante"
+    },
+    {
+      "tag": "requisitos",
+      "patterns": [
+        "requisitos", "que necesito", "requisitos sistema",
+        "computadora necesaria", "especificaciones", "hardware",
+        "puedo estudiar desde", "necesito instalar", "software necesario"
+      ],
+      "responses": [
+        "Solo necesitas una computadora con conexión a internet y un navegador actualizado.",
+        "Recomendamos: 8GB RAM, procesador i5 o equivalente, y 50GB de espacio libre.",
+        "Para algunos cursos necesitarás instalar Node.js y un editor de código como VS Code.",
+        "Windows, Mac o Linux funcionan perfectamente para nuestros cursos."
+      ],
+      "context": "informacion_curso"
+    },
+    {
+      "tag": "metodos_pago",
+      "patterns": [
+        "como pago", "metodos de pago", "tarjeta", "paypal",
+        "transferencia", "puedo pagar con", "factura", "recibo",
+        "pago seguro", "monedas", "cripto", "stripe"
+      ],
+      "responses": [
+        "Aceptamos tarjetas de crédito/débito, PayPal y transferencias bancarias.",
+        "Todos los pagos son seguros y procesados con encriptación SSL.",
+        "¿Necesitas factura para tu empresa? Podemos emitirla sin problema.",
+        "Los pagos se procesan a través de Stripe, una plataforma segura y confiable."
+      ],
+      "requires_auth": false
+    },
+    {
+      "tag": "soporte_tecnico",
+      "patterns": [
+        "problema tecnico", "error", "no funciona", "bug",
+        "reportar error", "ayuda tecnica", "plataforma falla",
+        "no puedo acceder", "login error", "pantalla negra",
+        "video no carga", "audio problema", "conexion lenta"
+      ],
+      "responses": [
+        "Lamento que tengas problemas. ¿Podrías describir el error específico?",
+        "Para soporte técnico, contacta a soporte@tudominio.com o usa el chat en vivo.",
+        "¿Ya intentaste limpiar caché del navegador o usar modo incógnito?",
+        "Nuestro equipo de soporte responde en menos de 24 horas hábiles."
+      ],
+      "context": "soporte",
+      "follow_up": ["horarios", "inscripcion"]
+    },
+    {
+      "tag": "cancelacion",
+      "patterns": [
+        "cancelar", "dar de baja", "cancelar suscripcion", "reembolso",
+        "devolucion", "cancelar cuenta", "baja definitiva", "policy cancelacion"
+      ],
+      "responses": [
+        "Puedes cancelar tu suscripción en cualquier momento desde tu panel de usuario.",
+        "Ofrecemos reembolso dentro de los primeros 14 días si no estás satisfecho.",
+        "Tu acceso permanece activo hasta el final del período pagado después de cancelar.",
+        "Para cancelaciones, contacta a billing@tudominio.com con tu número de cuenta."
+      ],
+      "requires_auth": true
+    },
+    {
+      "tag": "actualizacion_cuenta",
+      "patterns": [
+        "cambiar email", "actualizar datos", "cambiar contraseña",
+        "editar perfil", "actualizar informacion", "cambiar plan",
+        "upgrade", "downgrade", "modificar cuenta"
+      ],
+      "responses": [
+        "Puedes actualizar tus datos personales desde la sección 'Mi Perfil'.",
+        "Para cambiar tu contraseña, ve a Configuración > Seguridad.",
+        "El cambio de plan se refleja inmediatamente en tu cuenta.",
+        "Si necesitas ayuda, nuestro soporte puede guiarte paso a paso."
+      ],
+      "requires_auth": true
+    },
+    {
+      "tag": "comunidade",
+      "patterns": [
+        "comunidad", "foro", "discord", "slack", "grupo estudiantes",
+        "networking", "otros estudiantes", "chat comunidad",
+        "eventos comunidad", "meetup"
+      ],
+      "responses": [
+        "Tenemos una comunidad activa en Discord con miles de estudiantes.",
+        "El foro de la plataforma permite hacer preguntas y compartir proyectos.",
+        "Organizamos meetups mensuales virtuales para networking.",
+        "Únete a nuestro canal de Slack para colaboraciones y oportunidades laborales."
+      ],
+      "related_topics": ["inscripcion", "horarios"]
+    },
+    {
+      "tag": "proyectos",
+      "patterns": [
+        "proyectos", "portfolio", "ejercicios practicos", "casos reales",
+        "proyecto final", "github portfolio", "mostrar trabajo",
+        "proyectos curso", "practicas"
+      ],
+      "responses": [
+        "Cada curso incluye proyectos prácticos para aplicar lo aprendido.",
+        "Al finalizar, tendrás un portfolio con proyectos reales para mostrar.",
+        "Los proyectos son revisados por instructores con feedback personalizado.",
+        "Puedes subir tus proyectos a GitHub para construir tu portfolio profesional."
+      ],
+      "related_topics": ["certificacion", "inscripcion"]
+    },
+    {
+      "tag": "mentoria",
+      "patterns": [
+        "mentoria", "mentor", "tutor", "sesion individual",
+        "acompañamiento", "coach", "guidance", "orientacion carrera"
+      ],
+      "responses": [
+        "Ofrecemos sesiones de mentoría 1 a 1 con profesionales de la industria.",
+        "Los mentores te ayudan con dudas específicas y orientación de carrera.",
+        "Puedes agendar sesiones semanales o mensuales según tu plan.",
+        "Nuestros mentores trabajan en empresas tecnológicas líderes."
+      ],
+      "related_topics": ["certificacion", "proyectos"]
+    },
+    {
+      "tag": "empleo",
+      "patterns": [
+        "empleo", "trabajo", "bolso trabajo", "ofertas empleo",
+        "conseguir trabajo", "primer empleo dev", "entrevistas",
+        "preparacion entrevista", "cv developer", "linkedin"
+      ],
+      "responses": [
+        "Tenemos un bolsa de trabajo exclusiva para egresados de nuestros cursos.",
+        "Te preparamos para entrevistas técnicas con mock interviews.",
+        "Te ayudamos a optimizar tu CV y perfil de LinkedIn para el sector tech.",
+        "Nuestros partners contratan regularmente a nuestros graduados."
+      ],
+      "related_topics": ["certificacion", "proyectos", "mentoria"]
+    },
+    {
+      "tag": "becas",
+      "patterns": [
+        "becas", "descuento", "ayuda economica", "beca estudiante",
+        "precio reducido", "scholarship", "financiamiento", "pago cuotas"
+      ],
+      "responses": [
+        "Ofrecemos becas parciales y completas para estudiantes con necesidad económica.",
+        "Hay descuentos especiales para estudiantes, desempleados y países en desarrollo.",
+        "Puedes pagar en cuotas sin interés con nuestras opciones de financiamiento.",
+        "Postula a nuestras becas llenando el formulario en la sección de Ayuda."
+      ],
+      "related_topics": ["precios_cursos", "inscripcion"]
+    },
+    {
+      "tag": "idiomas",
+      "patterns": [
+        "idiomas", "ingles", "spanish", "portugues", "curso ingles",
+        "subtitulos", "traduccion", "multi idioma", "language"
+      ],
+      "responses": [
+        "Actualmente nuestros cursos están disponibles en español.",
+        "Estamos trabajando en añadir subtítulos en inglés y portugués.",
+        "La interfaz de la plataforma puede cambiarse a varios idiomas.",
+        "¿Te interesaría acceder a contenido en otro idioma? Tomamos nota de tu solicitud."
+      ],
+      "related_topics": ["configuracion"]
+    },
+    {
+      "tag": "configuracion",
+      "patterns": [
+        "configuracion", "preferencias", "ajustes", "notificaciones",
+        "tema oscuro", "idioma plataforma", "privacidad", "cookies"
+      ],
+      "responses": [
+        "Puedes personalizar tu experiencia en Configuración > Preferencias.",
+        "Activa o desactiva notificaciones por email según tu preferencia.",
+        "El tema oscuro reduce la fatiga visual durante sesiones largas.",
+        "Tu privacidad es importante. Revisa nuestra política de cookies y datos."
+      ],
+      "requires_auth": true
+    },
+    {
+      "tag": "mobile_app",
+      "patterns": [
+        "app movil", "aplicacion movil", "ios", "android",
+        "descargar app", "app store", "google play", "estudiar movil"
+      ],
+      "responses": [
+        "Nuestra app móvil está disponible para iOS y Android.",
+        "Puedes descargar la app desde App Store o Google Play.",
+        "La app permite estudiar offline descargando lecciones.",
+        "Las notificaciones push te mantienen al día con nuevos contenidos."
+      ],
+      "related_topics": ["configuracion", "requisitos"]
+    },
+    {
+      "tag": "offline",
+      "patterns": [
+        "offline", "sin internet", "descargar contenido", "modo offline",
+        "ver sin conexion", "contenido descargable", "estudiar offline"
+      ],
+      "responses": [
+        "Puedes descargar lecciones para verlas sin conexión a internet.",
+        "El modo offline está disponible en la app móvil y para usuarios Pro.",
+        "Las descargas expiran después de 30 días por razones de licencia.",
+        "Conéctate periódicamente para sincronizar tu progreso."
+      ],
+      "related_topics": ["mobile_app", "precios_cursos"]
+    },
+    {
+      "tag": "feedback",
+      "patterns": [
+        "feedback", "opinion", "sugerencia", "mejora", "comentario",
+        "reportar problema", "idea nueva", "votar feature", "encuesta"
+      ],
+      "responses": [
+        "¡Tu feedback es invaluable! Ayúdanos a mejorar la plataforma.",
+        "Puedes enviar sugerencias desde la sección de Ayuda > Enviar Feedback.",
+        "Realizamos encuestas periódicas para conocer las necesidades de los estudiantes.",
+        "Las mejores ideas de la comunidad se implementan en nuestras actualizaciones."
+      ],
+      "related_topics": ["comunidad", "soporte_tecnico"]
+    },
+    {
+      "tag": "referidos",
+      "patterns": [
+        "referir amigo", "invitar amigo", "programa referidos",
+        "codigo referido", "descuento amigo", "affiliate", "comision"
+      ],
+      "responses": [
+        "¡Refiere amigos y gana descuentos en tu suscripción!",
+        "Cada amigo que se registre con tu código te da un 10% de descuento.",
+        "No hay límite de referidos. ¡Cuanto más compartas, más ahorras!",
+        "Encuentra tu código único en tu panel de usuario > Referidos."
+      ],
+      "related_topics": ["precios_cursos", "inscripcion"]
+    },
+    {
+      "tag": "calendario",
+      "patterns": [
+        "calendario", "agenda", "recordatorio", "proximas clases",
+        "eventos", "webinar", "live session", "schedule"
+      ],
+      "responses": [
+        "El calendario de la plataforma muestra todas tus clases y eventos próximos.",
+        "Puedes sincronizar el calendario con Google Calendar o Outlook.",
+        "Recibirás recordatorios por email 24h antes de cada sesión en vivo.",
+        "Los webinars grabados quedan disponibles en la biblioteca de contenido."
+      ],
+      "related_topics": ["horarios", "comunidade"]
+    },
+    {
+      "tag": "biblioteca",
+      "patterns": [
+        "biblioteca", "recursos", "documentacion", "guias",
+        "material adicional", " ebooks", "cheatsheets", "referencias"
+      ],
+      "responses": [
+        "La biblioteca contiene recursos adicionales: guías, cheatsheets y ebooks.",
+        "Todo el material es descargable en PDF para consulta offline.",
+        "Actualizamos la biblioteca mensualmente con nuevo contenido.",
+        "Accede desde el menú principal > Recursos > Biblioteca."
+      ],
+      "related_topics": ["proyectos", "certificacion"]
+    },
+    {
+      "tag": "gamificacion",
+      "patterns": [
+        "gamificacion", "puntos", "logros", "badges", "niveles",
+        "ranking", "leaderboard", "recompensas", "streak"
+      ],
+      "responses": [
+        "Gana puntos y badges completando lecciones y proyectos.",
+        "Mantén tu racha (streak) estudiando consecutivamente para bonus.",
+        "El leaderboard muestra los estudiantes más activos de la semana.",
+        "Canjea puntos por descuentos, mentorías o contenido exclusivo."
+      ],
+      "related_topics": ["proyectos", "certificacion"]
+    },
+    {
+      "tag": "empresa",
+      "patterns": [
+        "empresa", "business", "equipos", "corporate", "training empresa",
+        "capacitacion equipos", "licencias empresa", "plan business"
+      ],
+      "responses": [
+        "Ofrecemos planes empresariales para capacitar equipos completos.",
+        "Dashboard administrativo para seguir el progreso de tus empleados.",
+        "Contenido personalizado según las necesidades de tu empresa.",
+        "Contacta a empresas@tudominio.com para una cotización personalizada."
+      ],
+      "related_topics": ["precios_cursos", "inscripcion"]
+    },
+    {
+      "tag": "privacy",
+      "patterns": [
+        "privacidad", "datos personales", "gdpr", "proteccion datos",
+        "politica privacidad", "cookies", "terminos condiciones", "legal"
+      ],
+      "responses": [
+        "Tu privacidad es nuestra prioridad. Cumplimos con GDPR y leyes locales.",
+        "No vendemos ni compartimos tus datos personales con terceros.",
+        "Puedes solicitar la eliminación de tus datos en cualquier momento.",
+        "Revisa nuestra Política de Privacidad completa en el footer del sitio."
+      ],
+      "requires_auth": false
+    },
+    {
+      "tag": "accesibilidad_plataforma",
+      "patterns": [
+        "accesibilidad plataforma", "discapacidad", "lector pantalla",
+        "navegacion teclado", "contraste", "tamaño fuente", "accesible"
+      ],
+      "responses": [
+        "Nuestra plataforma cumple con estándares WCAG 2.1 AA de accesibilidad.",
+        "Compatible con lectores de pantalla como NVDA y VoiceOver.",
+        "Puedes ajustar tamaño de fuente y contraste en Configuración.",
+        "Estamos constantemente mejorando la accesibilidad. ¡Tu feedback ayuda!"
+      ],
+      "related_topics": ["accesibilidad", "configuracion"]
+    },
+    {
+    "tag": "ejercicios_logica",
+    "patterns": [
+      "dame un ejercicio", "quiero practicar", "ponme un reto",
+      "ejercicio de logica", "reto de programacion", "practicar codigo"
+    ],
+    "responses": [
+      "🚀 **Reto de Lógica:** Crea una función que reciba un número y devuelva si es un número primo o no.",
+      "💻 **Desafío:** Escribe un algoritmo que invierta una cadena de texto sin usar el método `.reverse()`.",
+      "🔥 **Reto JS:** Crea un programa que imprima los números del 1 al 100, pero para múltiplos de 3 imprime 'Fizz' y para múltiplos de 5 'Buzz'.",
+      "🛠️ **Práctica:** Crea una función que reciba un array de números y devuelva el número más grande sin usar `Math.max()`."
+    ],
+    "difficulty": "principiante"
+  },
+  {
+    "tag": "errores_comunes",
+    "patterns": [
+      "tengo un error", "no funciona mi codigo", "error consola",
+      "undefined", "null pointer", "404 not found", "500 server error",
+      "error de sintaxis", "is not defined"
+    ],
+    "responses": [
+      "Los errores son parte del aprendizaje. 🔍 Si ves **'is not defined'**, revisa si declaraste la variable antes de usarla o si el nombre está bien escrito.",
+      "Si recibes un **404**, significa que la ruta (URL) a la que intentas acceder no existe. Revisa tu archivo de rutas o el endpoint en el fetch.",
+      "¿Te sale **'undefined'**? Eso suele pasar cuando intentas acceder a una propiedad de algo que no ha sido inicializado o una función que no retorna nada.",
+      "Tip de debug: Usa `console.log()` en puntos clave de tu código para ver qué valor tienen tus variables antes de que ocurra el error."
+    ]
+  },
+  {
+    "tag": "roadmap_estudio",
+    "patterns": [
+      "que aprendo primero", "ruta de estudio", "orden para aprender",
+      "como ser desarrollador", "que sigue despues de html", "guia de aprendizaje"
+    ],
+    "responses": [
+      "📍 **Ruta Recomendada:**\n1. HTML (Estructura)\n2. CSS (Diseño y Layouts)\n3. JavaScript (Lógica y DOM)\n4. Git/GitHub (Versiones)\n5. Un Framework (React/Vue) o Backend (Node/Python).",
+      "Para ser **Fullstack**, primero domina bien las bases del Frontend. Cuando te sientas cómodo con JavaScript asíncrono, salta a Node.js y bases de datos.",
+      "No intentes aprender todo a la vez. Enfócate en un lenguaje (como JavaScript o Python) y construye proyectos reales con él."
+    ]
+  },
+  {
+    "tag": "snippets_utiles",
+    "patterns": [
+      "ejemplo fetch", "como hacer un fetch", "codigo de conexion",
+      "centrar div", "ejemplo flecha", "arrow function ejemplo"
+    ],
+    "responses": [
+      "Aquí tienes un **fetch básico**:\n`fetch(url).then(res => res.json()).then(data => console.log(data))`",
+      "Para **centrar un div** con CSS:\n`display: flex; justify-content: center; align-items: center;`",
+      "Una **Arrow Function** se ve así:\n`const miFuncion = (param) => { return param * 2; }`"
+    ]
+  },
+  {
+    "tag": "consejos_empleo",
+    "patterns": [
+      "conseguir trabajo", "primer empleo", "portafolio",
+      "consejos entrevista", "cv de programador", "linkedin dev"
+    ],
+    "responses": [
+      "Para tu primer empleo, el **portafolio** es más importante que el CV. Sube tus proyectos a GitHub y despliega los mejores en Vercel o Netlify.",
+      "En las entrevistas técnicas, explica tu proceso de pensamiento en voz alta. A los reclutadores les importa más cómo resuelves problemas que si te sabes la sintaxis de memoria.",
+      "Optimiza tu LinkedIn: usa palabras clave como 'JavaScript', 'React' y 'Clean Code', y comparte lo que vas aprendiendo cada semana."
+    ]
+  },
+  {
+    "tag": "recursos_gratuitos",
+    "patterns": [
+      "donde estudiar gratis", "libros gratis", "documentacion",
+      "paginas para practicar", "freecodecamp", "codewars"
+    ],
+    "responses": [
+      "Te recomiendo: **FreeCodeCamp** (proyectos reales), **MDN Web Docs** (la biblia de la web) y **Exercism** para practicar lógica.",
+      "Para retos diarios de código, visita **Codewars** o **HackerRank**. Te ayudarán mucho a mejorar tu lógica de programación.",
+      "En YouTube, canales como Midudev o HolaMundo son excelentes para estar al día con las tecnologías actuales."
+    ]
+  },
+  {
+    "tag": "motivacion",
+    "patterns": [
+      "estoy frustrado", "no entiendo nada", "esto es dificil",
+      "quiero rendirme", "no sirvo para programar"
+    ],
+    "responses": [
+      "¡No te rindas! 💪 Programar es como aprender un nuevo idioma; la frustración es señal de que tu cerebro está creando nuevas conexiones.",
+      "Incluso los seniors buscan en Google cosas básicas. La clave no es saberlo todo, sino saber dónde buscar la solución.",
+      "Toma un descanso de 15 minutos, camina un poco y vuelve al código. A veces la solución llega cuando dejas de mirar la pantalla."
+    ]
+  },
+  {
+    "tag": "spring_boot",
+    "patterns": [
+      "spring boot", "java backend", "jpa", "hibernate", "spring security",
+      "anotaciones spring", "bean", "autowired", "repository", "controller spring"
+    ],
+    "responses": [
+      "**Spring Boot** facilita la creación de aplicaciones Java independientes. Usa anotaciones como `@RestController` para APIs y `@Service` para la lógica de negocio.",
+      "Para la persistencia de datos, **Spring Data JPA** te permite realizar operaciones CRUD heredando de `JpaRepository`. ¡Es super eficiente!",
+      "¿Necesitas ayuda con **Spring Security**? Recuerda que es el estándar para proteger tus aplicaciones, manejando autenticación y autorización (RBAC).",
+      "El concepto de **Inyección de Dependencias** es clave en Spring. Usa `@Autowired` para dejar que el framework gestione las instancias de tus clases."
+    ],
+    "difficulty": "intermedio"
+  },
+  {
+    "tag": "sql_avanzado",
+    "patterns": [
+      "procedimientos almacenados", "triggers", "disparadores", "vistas sql",
+      "stored procedures", "funciones sql", "eventos mysql", "indices bd"
+    ],
+    "responses": [
+      "Los **Stored Procedures** son scripts guardados en la base de datos que puedes ejecutar para tareas repetitivas. Ayudan a reducir el tráfico de red.",
+      "Un **Trigger** se dispara automáticamente ante un evento (INSERT, UPDATE, DELETE). Son útiles para auditorías o validaciones complejas.",
+      "Las **Vistas (Views)** son consultas guardadas que actúan como tablas virtuales. Ideales para simplificar consultas largas y proteger datos sensibles.",
+      "Para mejorar la velocidad de tus consultas, no olvides usar **Índices**. Un índice bien colocado puede convertir una consulta lenta en una instantánea."
+    ],
+    "difficulty": "avanzado"
+  },
+  {
+    "tag": "arquitectura_software",
+    "patterns": [
+      "solid", "principios solid", "patrones de diseño", "mvc",
+      "arquitectura limpia", "clean architecture", "singleton", "factory"
+    ],
+    "responses": [
+      "Los **principios SOLID** (Single Responsibility, Open/Closed, etc.) son la base para escribir código mantenible y fácil de testear.",
+      "El patrón **MVC (Modelo-Vista-Controlador)** separa la lógica de datos, la interfaz y la gestión de peticiones. Es el estándar en frameworks como Spring o Express.",
+      "¿Conoces los **Patrones Creacionales**? El *Singleton* asegura una única instancia de una clase, mientras que el *Factory* centraliza la creación de objetos.",
+      "La **Arquitectura Limpia** busca desacoplar la lógica de negocio de los detalles técnicos (como la base de datos o el framework)."
+    ],
+    "difficulty": "avanzado"
+  },
+  {
+    "tag": "git_avanzado",
+    "patterns": [
+      "conflictos git", "git rebase", "git stash", "borrar rama",
+      "unir ramas", "git cherry-pick", "ignorar archivos", "gitignore"
+    ],
+    "responses": [
+      "Para guardar cambios temporalmente sin hacer commit, usa `git stash`. Luego puedes recuperarlos con `git stash pop`.",
+      "Si tienes un **conflicto de fusión**, Git marcará los archivos. Debes elegir qué versión mantener, guardar y hacer `git commit` para finalizar.",
+      "El comando `git cherry-pick` permite traer un commit específico de una rama a otra sin tener que fusionar toda la rama.",
+      "Usa un archivo `.gitignore` para evitar que carpetas pesadas como `node_modules` o archivos de configuración secreta se suban a tu repositorio."
+    ]
+  },
+  {
+    "tag": "frontend_moderno",
+    "patterns": [
+      "vite", "react hooks", "tailwind css", "componentes",
+      "props", "estado global", "context api", "v-if v-for"
+    ],
+    "responses": [
+      "**Vite** es la herramienta de construcción moderna que reemplazó a Create React App por ser muchísimo más rápida en el desarrollo.",
+      "En **React**, los *Hooks* te permiten usar el estado y otras características sin escribir clases. `useState` y `useEffect` son los más comunes.",
+      "**Tailwind CSS** es un framework de utilidades que te permite diseñar interfaces directamente en tu HTML/JSX usando clases predefinidas.",
+      "Las **Props** son la forma en que pasamos información de un componente padre a un hijo. Recuerda que en React fluyen en una sola dirección."
+    ]
+  },
+  {
+    "tag": "docker_basico",
+    "patterns": [
+      "que es docker", "contenedor", "imagen docker", "docker-compose",
+      "dockerfile", "volumenes docker", "exponer puerto"
+    ],
+    "responses": [
+      "**Docker** permite empaquetar tu app con todas sus librerías para que funcione igual en cualquier computadora. ¡Se acabó el 'en mi máquina sí funciona'!",
+      "Un **Dockerfile** es la receta para crear una imagen, mientras que un **Contenedor** es la instancia de esa imagen ejecutándose.",
+      "**Docker Compose** es genial para levantar varios servicios a la vez (por ejemplo, tu app y tu base de datos) con un solo comando: `docker-compose up`.",
+      "Los **Volúmenes** se usan para que los datos de tu base de datos no se borren cuando detienes el contenedor."
+    ]
+  }
+  ],
+  "config": {
+    "name": "Asistente Virtual de Aprendizaje",
+    "version": "2.0",
+    "language": "es",
+    "fallback_threshold": 0.6,
+    "max_history": 10,
+    "context_window": 5,
+    "features": {
+      "sentiment_analysis": true,
+      "spell_check": true,
+      "multi_language": false,
+      "voice_support": false
+    }
+  }
+}

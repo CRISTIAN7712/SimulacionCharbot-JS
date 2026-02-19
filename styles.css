@@ -1,0 +1,91 @@
+:root {
+    --bg:#0f172a;
+    --chat:#1e293b;
+    --user:#3b82f6;
+    --bot:#22c55e;
+    --text:#f1f5f9;
+}
+
+.light {
+    --bg:#f1f5f9;
+    --chat:#ffffff;
+    --text:#0f172a;
+}
+
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    transition:0.3s;
+}
+
+.chat {
+    width: 420px;
+    max-width: 95%; /* Responsive: no se sale en pantallas pequeñas */
+    height: 550px;  /* TAMAÑO FIJO: El contenedor no crecerá más de esto */
+    background: var(--chat);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    box-sizing: border-box; /* Asegura que el padding no sume al tamaño final */
+}
+
+.messages {
+    flex: 1;           /* Ocupa todo el espacio disponible entre el título y el input */
+    overflow-y: auto;  /* Activa el scroll vertical si el contenido desborda */
+    margin-bottom: 15px;
+    padding-right: 5px; /* Espacio para que el scrollbar no tape el texto */
+    display: flex;
+    flex-direction: column; /* Mantiene el orden de los mensajes */
+}
+
+/* Opcional: Personalizar el scroll para que se vea más moderno */
+.messages::-webkit-scrollbar {
+    width: 6px;
+}
+.messages::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 10px;
+}
+
+.message{
+    padding:8px 12px;
+    margin:6px 0;
+    border-radius:15px;
+    max-width:75%;
+}
+
+.user{
+    background:var(--user);
+    align-self:flex-end;
+}
+
+.bot{
+    background:var(--bot);
+    align-self:flex-start;
+}
+
+.typing{
+    opacity:0.6;
+    font-style:italic;
+}
+
+input,button{
+    padding:8px;
+    border-radius:10px;
+    border:none;
+}
+
+button{
+    background:#6366f1;
+    color:white;
+    cursor:pointer;
+    margin-left:5px;
+}
